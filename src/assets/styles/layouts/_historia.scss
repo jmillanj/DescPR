@@ -1,0 +1,39 @@
+@use "../variables";
+@use "../mixins";
+
+.historia {
+  background-color: variables.$background-color;
+  padding: 4rem 1.5rem;
+
+  &__container {
+    @include mixins.container;
+    text-align: center;
+  }
+
+  &__title {
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 1.5rem;
+  }
+
+  &__text {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: variables.$text-color
+  }
+
+  @media (min-width: variables.$breakpoint-xl) {
+    padding: 6rem 2rem;
+
+    &__title {
+      font-size: 2.5rem;
+    }
+
+    &__text {
+      font-size: 1.2rem;
+    }
+  }
+}
+

@@ -1,0 +1,42 @@
+@use "../variables";
+
+.hero {
+
+  background: url("https://upload.wikimedia.org/wikipedia/commons/e/e8/Bah%C3%ADa_de_C%C3%A1diz_desde_Puerto_Real.jpg") center/cover no-repeat;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; // alinea contenido abajo
+  align-items: center;
+  text-align: center;
+  padding: 2rem; // padding horizontal y vertical
+  min-height: 80vh; // altura mínima del hero
+  position: relative;
+
+  &__title {
+    font-size: 3rem;
+    margin: 0.5rem 0;
+  }
+
+  &__subtitle {
+    font-size: 1.5rem;
+    margin: 0 0 2rem 0;
+  }
+
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding: 4rem;
+    min-height: 90vh;
+
+    &__title {
+      font-size: 4rem;
+    }
+
+    &__subtitle {
+      font-size: 2rem;
+      margin-bottom: 2.5rem;
+    }
+  }
+}

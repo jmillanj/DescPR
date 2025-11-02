@@ -13,7 +13,15 @@
  * It's a best practice to use a different partial for each page
  */
 
- @use "layouts/home";
+ @use "layouts/base";
+ @use "layouts/navbar";
+ @use "layouts/hero";
+ @use "layouts/historia";
+ @use "layouts/lugares";
+ @use "layouts/eventos";
+ @use "layouts/map";
+ @use "layouts/gastronomia";
+ @use "layouts/footer";
 
 /**
  * Do NOT include anything else in this file!

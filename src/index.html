@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss"><!-- do not remove this line! -->
+    <meta name="description" content="Descubre Puerto Real, un rincón con historia, naturaleza y cultura en la Bahía de Cádiz." />
+    <title>Descubre Puerto Real</title>
+  </head>
+
+  <body>
+
+    <header>
+       <!-- BARRA DE NAVEGACION -->
+      <section class="navbar">
+        <nav class="navbar__container">
+          <ul class="navbar__menu">
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#history">Historia</a></li>
+            <li><a href="#places">Lugares</a></li>
+            <li><a href="#food">Gastronomía</a></li>
+            <li><a href="#nature">Naturaleza</a></li>
+            <li><a href="#events">Eventos</a></li>
+            <li><a href="#map">Mapa</a></li>
+          </ul>
+        </nav>
+      </section>
+
+      <!-- HERO -->
+      <section class="hero" id="hero">
+        <div class="hero__content">
+          <p class="hero__title">Puerto Real</p>
+          <p class="hero__subtitle">Puerta natural a la Bahía de Cádiz</p>
+        </div>
+      </section>
+    </header>
+ 
+    <main>
+      <!-- HISTORIA -->
+      <section id="historia" class="historia">
+        <div class="historia__container">
+          <p class="historia__title">Historia de Puerto Real</p>
+          <p class="historia__text">
+            Fundada en 1483 por los Reyes Católicos, Puerto Real fue uno de los primeros puertos reales de la Bahía de Cádiz. Su historia está marcada por su relación con la marinería, los astilleros y su importante papel en el comercio con América.
+          </p>
+        </div>
+      </section>
+
+      <!-- LUGARES DESTACADOS -->
+      <section id="lugares" class="lugares">
+        <div class="lugares__container">
+          <h2 class="lugares__title">Lugares destacados</h2>
+
+          <div class="lugares__carousel swiper">
+            <div class="swiper-wrapper">
+            </div>
+
+            <!-- Botones del carrusel -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GASTRONOMÍA -->
+      <section id="gastronomia" class="gastronomia">
+      </section>
+
+      <!-- NATURALEZA -->
+      <section id="naturaleza" class="naturaleza">
+      </section>
+
+      <!-- EVENTOS -->
+      <section id="eventos" class="eventos">
+      </section>
+
+      <!-- MAPA -->
+      <section id="map" class="map">
+      </section>
+    </main>
+
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script><!-- do not remove this line! -->
+  </body>
+</html>
